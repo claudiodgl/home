@@ -1,6 +1,6 @@
 window.SCHOLAR = {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-11-27",
+ "fetched": "2026-12-03",
  "citations": {
   "all": 355,
   "since": 316
@@ -416,7 +416,7 @@ window.SCHOLAR = {
   {
    "title": "Fairness-Aware Urban Planning in Sweden: An Interactive Visualization Tool for Equitable Cities",
    "authors": "R Othman, B Powley, RM Martins, A Soares, A Kerren, N Ferreira, ...",
-   "venue": "EuroVis 2025, 2025",
+   "venue": "The Eurographics Association, 2025",
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:M3ejUd6NZC8C",
