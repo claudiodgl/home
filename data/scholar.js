@@ -1,16 +1,16 @@
 window.SCHOLAR = {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-05",
  "citations": {
-  "all": 355,
-  "since": 316
+  "all": 356,
+  "since": 317
  },
  "h_index": {
   "all": 10,
   "since": 10
  },
  "i10_index": {
-  "all": 11,
+  "all": 12,
   "since": 11
  },
  "per_year": {
@@ -23,7 +23,7 @@ window.SCHOLAR = {
   "2023": 44,
   "2024": 51,
   "2025": 57,
-  "2026": 64
+  "2026": 65
  },
  "publications": [
   {
@@ -117,21 +117,21 @@ window.SCHOLAR = {
    "authors_full": null
   },
   {
+   "title": "The global migration network of sex-workers",
+   "authors": "LEC Rocha, P Holme, CDG Linhares",
+   "venue": "Journal of Computational Social Science 5 (1), 969-985, 2022",
+   "year": 2022,
+   "citations": 10,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:ufrVoPGSRksC",
+   "authors_full": null
+  },
+  {
    "title": "A streaming edge sampling method for network visualization",
    "authors": "JR Ponciano, CDG Linhares, LEC Rocha, ER Faria, BAN Travençolo",
    "venue": "Knowledge and Information Systems 63 (7), 1717-1743, 2021",
    "year": 2021,
    "citations": 10,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:eQOLeE2rZwMC",
-   "authors_full": null
-  },
-  {
-   "title": "The global migration network of sex-workers",
-   "authors": "LEC Rocha, P Holme, CDG Linhares",
-   "venue": "Journal of Computational Social Science 5 (1), 969-985, 2022",
-   "year": 2022,
-   "citations": 9,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:ufrVoPGSRksC",
    "authors_full": null
   },
   {
@@ -342,6 +342,15 @@ window.SCHOLAR = {
    "authors_full": null
   },
   {
+   "title": "EuroVis GDxDR 2026: Frontmatter",
+   "authors": "CDG Linhares, A Kerren, R Martins, A Soares, A Arleo, S van den Elzen, ...",
+   "venue": "The Eurographics Association, 2026",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:bEWYMUwI8FkC",
+   "authors_full": null
+  },
+  {
    "title": "ForestVis: Visualization of 3D Forestry Point Clouds",
    "authors": "B Powley, P Horváth, B Dahy, N Ferreira, JES Fransson, A Kerren, ...",
    "venue": "IEEE Transactions on Visualization and Computer Graphics, 2026",
@@ -393,6 +402,15 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:_kc_bZDykSQC",
+   "authors_full": null
+  },
+  {
+   "title": "Visualizing Individual Tree Characteristics in Forest 3D Point Clouds Using Remote Sensing Data",
+   "authors": "A Soares, JL Zapico, CDG Linhares, RM Martins, B Powley, L Ene, ...",
+   "venue": "Silvilaser 2025, Quebec, Canada, September 29-October 3, 2025, 2025",
+   "year": 2025,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:iH-uZ7U-co4C",
    "authors_full": null
   },
   {
