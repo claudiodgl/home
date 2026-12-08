@@ -1,9 +1,9 @@
 {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-12-06",
+ "fetched": "2026-12-08",
  "citations": {
-  "all": 356,
-  "since": 317
+  "all": 357,
+  "since": 318
  },
  "h_index": {
   "all": 10,
@@ -22,8 +22,8 @@
   "2022": 51,
   "2023": 44,
   "2024": 51,
-  "2025": 57,
-  "2026": 65
+  "2025": 56,
+  "2026": 67
  },
  "publications": [
   {
@@ -67,7 +67,7 @@
    "authors": "CDG Linhares, JR Ponciano, DS Pedro, LEC Rocha, AJM Traina, J Poco",
    "venue": "IEEE transactions on visualization and computer graphics 29 (1), 203-213, 2022",
    "year": 2022,
-   "citations": 24,
+   "citations": 25,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:0EnyYjriUFMC",
    "authors_full": null
   },
