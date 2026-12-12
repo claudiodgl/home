@@ -2,8 +2,8 @@
 
 Both the citation numbers and the co-authorship network on the page are built from
 this one snapshot, so they always agree. The profile list abbreviates long author
-lists ("..."), so each paper's Scholar page is also read for the full author names
-(cached in data/scholar_authors.json, so later runs only fetch new papers).
+lists ("..."), so the full author names are looked up in open databases (tools/authors.py)
+and cached in data/scholar_authors.json, so later runs only look up new papers.
 
 Google Scholar has no API and blocks browser (CORS) requests, so the page cannot
 read Scholar live. Run this script instead (locally, or from a scheduled GitHub
@@ -12,7 +12,7 @@ Action) and commit the output:
     python tools/fetch_scholar.py
 
 Scholar sometimes answers automated requests with a CAPTCHA page; the script then
-stops without touching the existing data, so the site keeps the last good snapshot.
+keeps the last good paper list and only looks up authors that are still missing.
 """
 import datetime
 import html
@@ -22,8 +22,9 @@ import re
 import sys
 import random
 import time
-import urllib.error
 import urllib.request
+
+import authors
 
 USER = "4Cj0tLEAAAAJ"
 URL = f"https://scholar.google.com/citations?user={USER}&hl=en&cstart=0&pagesize=100&sortby=citedby"
@@ -91,29 +92,33 @@ def main():
     try:
         data = parse(get(URL))
     except (ValueError, OSError) as e:
-        print("Scholar fetch failed:", e, "- keeping previous data", file=sys.stderr)
-        return 1
+        print("Scholar fetch failed:", e, "- keeping the previous paper list", file=sys.stderr)
+        last = OUT / "scholar.json"
+        if not last.exists():
+            return 1
+        data = json.loads(last.read_text(encoding="utf-8"))   # still look up missing authors
     OUT.mkdir(exist_ok=True)
     cache_p = OUT / "scholar_authors.json"
     cache = json.loads(cache_p.read_text(encoding="utf-8")) if cache_p.exists() else {}
+    blocked = False
+    missing = []
     for p in data["publications"]:
-        if not p["url"]:
+        if not p["url"] or p["url"] in cache:
             continue
-        if p["url"] not in cache:
-            time.sleep(random.uniform(2.5, 5))   # be gentle: Scholar blocks fast clients
+        found, source = authors.find(p["title"], p["authors"])
+        cut = authors.split_scholar(p["authors"])[1] and p["year"]   # the network skips undated entries
+        if not found and cut and not blocked:   # last resort: Scholar's own page, usually blocked
+            time.sleep(random.uniform(2.5, 5))
             try:
-                a = full_authors(p["url"])
-            except urllib.error.HTTPError as e:
-                if e.code == 429:   # rate-limited: stop now, the rest is fetched on a later run
-                    print("Scholar rate limit (429); remaining author lists will be fetched next run", file=sys.stderr)
-                    break
-                a = None
+                found, source = full_authors(p["url"]), "Scholar"
             except OSError:
-                a = None
-            if not a:
-                print("  could not read authors for:", p["title"][:60], file=sys.stderr)
-            else:
-                cache[p["url"]] = a
+                found = None
+            blocked = not found                 # one refusal is enough, do not keep asking
+        if found:
+            cache[p["url"]] = found
+            print(f"  + {source}: {p['title'][:70]}")
+        elif cut:
+            missing.append(p["title"])
     for p in data["publications"]:
         p["authors_full"] = cache.get(p["url"])     # None until fetched; the page falls back gracefully
     cache_p.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -122,6 +127,9 @@ def main():
     (OUT / "scholar.js").write_text("window.SCHOLAR = " + js + ";\n", encoding="utf-8")
     print(f"{data['citations']['all']} citations, h={data['h_index']['all']}, "
           f"{len(data['publications'])} publications -> {OUT}")
+    for t in missing:   # "::warning::" shows up on the GitHub Actions run page
+        print(f"::warning::co-authors cut off by Scholar and found nowhere else "
+              f"(retried next run; or add the paper to data/pubs.js): {t}")
     return 0
 
 

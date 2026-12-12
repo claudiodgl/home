@@ -13,13 +13,17 @@
   function tnorm(t){return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g," ").trim().slice(0,48)}
   var byTitle={};(window.PUBS||[]).forEach(function(p){byTitle[tnorm(p.t)]=p});
   if(S&&S.publications){
-    /* the paper list comes from Scholar; authors: full list fetched by the script, else the
-       matching entry in pubs.js, else Scholar's (possibly shortened) list */
+    /* the paper list comes from Scholar; authors: the hand-checked
+       entry in pubs.js, else the full list found by the script, else Scholar's (possibly shortened) list */
     P=S.publications.filter(function(p){return p.year&&p.authors}).map(function(p){
-      var m=byTitle[tnorm(p.title)],a=p.authors_full||(m&&m.a)||p.authors.replace(/,?\s*\.\.\.\s*$/,"");
+      var m=byTitle[tnorm(p.title)],a=(m&&m.a)||p.authors_full||p.authors.replace(/,?\s*\.\.\.\s*$/,"");
       return {y:p.year,t:m?m.t:p.title,a:a,v:m?m.v:p.venue.replace(/,?\s*\d{4}\s*$/,""),l:[["Paper",m&&m.l[0]?m.l[0][1]:p.url]]}});
   }else if(window.PUBS){P=window.PUBS}else return;
-  var SELF="c linhares",EGO="Claudio",Y0=2017,Y1=2026;
+  var SELF="c linhares",EGO="Claudio",Y0=2017,Y1=Math.max(2026,d3.max(P,function(p){return p.y}));
+  /* the last year follows the data, so a new year needs no edit here */
+  var yIn=document.getElementById("netYear");yIn.max=Y1;yIn.value=Y1;
+  document.getElementById("netYearLbl").textContent=Y1;
+  document.querySelector(".net-legend .ends span:last-child").textContent=Y1;
 
   /* ---------- build graph ---------- */
   function strip(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"")}

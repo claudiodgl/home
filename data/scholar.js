@@ -1,6 +1,6 @@
 window.SCHOLAR = {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-12",
  "citations": {
   "all": 357,
   "since": 318
@@ -33,7 +33,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 51,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:UebtZRa9Y70C",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Daniel Mário de Lima, Jean R. Ponciano, Mauro Marcel Olivatto, Marco Antonio Gutierrez, Jorge Poco, Caetano Traina, Agma J. M. Traina"
   },
   {
    "title": "DyNetVis: a system for visualization of dynamic networks",
@@ -42,7 +42,7 @@ window.SCHOLAR = {
    "year": 2017,
    "citations": 49,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:u5HHmVD_uO8C",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Bruno Augusto Nassif Travençolo, José Gustavo S. Paiva, Luis E. C. Rocha"
   },
   {
    "title": "Visual analysis for evaluation of community detection algorithms",
@@ -51,7 +51,7 @@ window.SCHOLAR = {
    "year": 2020,
    "citations": 41,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:IjCSPb-OGe4C",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, Fabíola S. F. Pereira, Luis E. C. Rocha, José Gustavo S. Paiva, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "A scalable node ordering strategy based on community structure for enhanced temporal network visualization",
@@ -60,7 +60,7 @@ window.SCHOLAR = {
    "year": 2019,
    "citations": 33,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:UeHWp8X0CEIC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, Fabíola S. F. Pereira, Luis E. C. Rocha, José Gustavo S. Paiva, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "LargeNetVis: Visual exploration of large temporal networks based on community taxonomies",
@@ -69,7 +69,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 25,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:0EnyYjriUFMC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, Diogenes S. Pedro, Luis E. C. Rocha, Agma J. M. Traina, Jorge Poco"
   },
   {
    "title": "Visualisation of structure and processes on temporal networks",
@@ -78,7 +78,7 @@ window.SCHOLAR = {
    "year": 2023,
    "citations": 18,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:Zph67rFs4hoC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, José Gustavo S. Paiva, Bruno Augusto Nassif Travençolo, Luis E. C. Rocha"
   },
   {
    "title": "An online and nonuniform timeslicing method for network visualisation",
@@ -87,7 +87,7 @@ window.SCHOLAR = {
    "year": 2021,
    "citations": 14,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:W7OEmFMy1HYC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Cláudio D. G. Linhares, Elaine R. Faria, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "DyNetVis-An interactive software to visualize structure and epidemics on temporal networks",
@@ -96,7 +96,7 @@ window.SCHOLAR = {
    "year": 2020,
    "citations": 14,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:YsMSGLbcyi4C",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, José Gustavo S. Paiva, Luis E. C. Rocha, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "Visual analysis of contact patterns in school environments",
@@ -105,7 +105,7 @@ window.SCHOLAR = {
    "year": 2020,
    "citations": 14,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:Y0pCki6q_DkC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Cláudio D. G. Linhares, Sara Luzia de Melo, Luciano Vieira Lima, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "A comparative analysis for visualizing the temporal evolution of contact networks: a user study",
@@ -114,7 +114,7 @@ window.SCHOLAR = {
    "year": 2021,
    "citations": 11,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:WF5omc3nYNoC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, José Gustavo S. Paiva, Bruno Augusto Nassif Travençolo, Luis E. C. Rocha"
   },
   {
    "title": "The global migration network of sex-workers",
@@ -123,7 +123,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 10,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:ufrVoPGSRksC",
-   "authors_full": null
+   "authors_full": "Luis E. C. Rocha, Petter Holme, Cláudio D. G. Linhares"
   },
   {
    "title": "A streaming edge sampling method for network visualization",
@@ -132,7 +132,7 @@ window.SCHOLAR = {
    "year": 2021,
    "citations": 10,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:eQOLeE2rZwMC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Cláudio D. G. Linhares, Luis E. C. Rocha, Elaine R. Faria, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "ZigzagNetVis: Suggesting temporal resolutions for graph visualization using zigzag persistence",
@@ -141,7 +141,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 8,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:aqlVkmm33-oC",
-   "authors_full": null
+   "authors_full": "Raphaël Tinarrage, Jean R. Ponciano, Claudio D. G. Linhares, Agma J. M. Traina, Jorge Poco"
   },
   {
    "title": "Creative destruction and technological paradigms in manufacturing: A large-scale review and framework for technology portfolio assessment",
@@ -150,7 +150,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 7,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:4DMP91E08xMC",
-   "authors_full": null
+   "authors_full": "Muntaser Mohamed Nuttah, Hatem Algabroun, Claudio D. G. Linhares, Lars Håkansson"
   },
   {
    "title": "That's my jam! Uma Análise Temporal sobre a Evolução das Preferências dos Usuários em uma Rede Social de Músicas",
@@ -159,7 +159,7 @@ window.SCHOLAR = {
    "year": 2018,
    "citations": 7,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:d1gkVwhDpl0C",
-   "authors_full": null
+   "authors_full": "Fabíola S. F. Pereira, Cláudio D. G. Linhares, Jean R. Ponciano, João Manuel Portela da Gama, Sandra de Amo, Gina M. B. Oliveira"
   },
   {
    "title": "A temporal network visualization and data analysis on two decades of sbsi",
@@ -168,7 +168,7 @@ window.SCHOLAR = {
    "year": 2024,
    "citations": 6,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:kNdYIx-mwKoC",
-   "authors_full": null
+   "authors_full": "Lucas Correa Lemos, Célia Ghedini Ralha, Daniela Barreiro Claro, RSP Maciel, Aline Aparecida Agostini Argolo, Cláudio D. G. Linhares"
   },
   {
    "title": "Simulating and visualizing infection spread dynamics with temporal networks",
@@ -177,7 +177,7 @@ window.SCHOLAR = {
    "year": 2021,
    "citations": 5,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:LkGwnXOMwfcC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Gabriel P. Vezono, Cláudio D. G. Linhares"
   },
   {
    "title": "Investigation of amplification-based DDoS attacks on IoT devices",
@@ -186,7 +186,7 @@ window.SCHOLAR = {
    "year": 2020,
    "citations": 5,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:Tyk-4Ss8FVUC",
-   "authors_full": null
+   "authors_full": "Sandro Oliveira, Cláudio D. G. Linhares, Bruno Augusto Nassif Travençolo, Rodrigo Sanches Miani"
   },
   {
    "title": "A network-based visual analytics approach for performance evaluation of swarms of robots in the surveillance task",
@@ -195,7 +195,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 4,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:8k81kl-MbHgC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Claudiney R. Tinoco, Jean R. Ponciano, Gina M. B. Oliveira, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "Combining clutter reduction methods for temporal network visualization",
@@ -204,7 +204,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 4,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:Se3iqnhoufwC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Cláudio D. G. Linhares, Luis E. C. Rocha, Elaine R. Faria, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "Técnicas de análise visual de redes temporais",
@@ -213,7 +213,7 @@ window.SCHOLAR = {
    "year": 2016,
    "citations": 4,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:9yKSN-GCB0IC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares"
   },
   {
    "title": "Canonical correlation and visual analytics for water resources analysis",
@@ -222,7 +222,7 @@ window.SCHOLAR = {
    "year": 2024,
    "citations": 3,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:roLk4NBRz8UC",
-   "authors_full": null
+   "authors_full": "Arezoo Bybordi, Terri Thampan, Cláudio D. G. Linhares, Jean R. Ponciano, Bruno Augusto Nassif Travençolo, José Gustavo S. Paiva, Ronak Etemadpour"
   },
   {
    "title": "Exploratory analysis on market basket data using network visualization",
@@ -231,7 +231,7 @@ window.SCHOLAR = {
    "year": 2023,
    "citations": 3,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:3fE2CSJIrl8C",
-   "authors_full": null
+   "authors_full": "Henrique Luiz Shibata Gino, Diogenes S. Pedro, Jean R. Ponciano, Cláudio D. G. Linhares, Agma J. M. Traina"
   },
   {
    "title": "I-CovidVis–A visual analytics tool for interoperable healthcare databases using graphs",
@@ -240,7 +240,7 @@ window.SCHOLAR = {
    "year": 2021,
    "citations": 3,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:_FxGoFyzp5QC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Daniel Mário de Lima, Christian Cesar Bones, Marina de Sa Rebelo, Marco Antonio Gutierrez, Caetano Traina, Agma J. M. Traina"
   },
   {
    "title": "Análise temporal de uma rede de contato hospitalar utilizando técnicas de visualização de informação",
@@ -249,7 +249,7 @@ window.SCHOLAR = {
    "year": 2017,
    "citations": 3,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:u-x6o8ySG0sC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Jean R. Ponciano, Luis E. C. Rocha, José Gustavo De S. Paiva, Bruno Augusto Nassif Travençolo"
   },
   {
    "title": "Visual analytics tailored to support e-commerce marketplace advertising: The ecommvis platform",
@@ -267,7 +267,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 1,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:-f6ydRqryjwC",
-   "authors_full": null
+   "authors_full": "Claudio D. G. Linhares, Jean R. Ponciano, Martim R. Oliveira, Amilcar Soares, Agma J.M. Traina, Andreas Kerren"
   },
   {
    "title": "ECommVis: Supporting E-Commerce Marketplace Advertising Outcomes Through a Visual Analytics System",
@@ -276,7 +276,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 1,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:L8Ckcad2t8MC",
-   "authors_full": null
+   "authors_full": "Henrique L. S. Gino, Jean R. Ponciano, Claudio D. G. Linhares, Agma J. M. Traina"
   },
   {
    "title": "A Visualization Approach for Simulating and Analyzing Infection Spread Dynamics Using Temporal Networks",
@@ -285,7 +285,7 @@ window.SCHOLAR = {
    "year": 2022,
    "citations": 1,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:5nxA0vEk-isC",
-   "authors_full": null
+   "authors_full": "Jean R. Ponciano, Gabriel P. Vezono, Cláudio D. G. Linhares"
   },
   {
    "title": "Sidewalk Stewards: A Visual Analytics Approach for Interactive Topology Repair of Sidewalk Networks",
@@ -294,7 +294,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:r0BpntZqJG4C",
-   "authors_full": null
+   "authors_full": "Stefan Cobeli, Leonardo Ferreira, Logan Loch, Luiza Melo, Peyman Baghershahi, Cláudio D. G. Linhares, Nivan Ferreira, Sourav Medya, Fabio Miranda, Maryam Hosseini"
   },
   {
    "title": "Gazeful: A human-centered end-to-end eye-tracking workflow from recording to interactive analysis",
@@ -303,7 +303,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:TQgYirikUcIC",
-   "authors_full": null
+   "authors_full": "Maciej Jan Korzenecki, Claudio D.G. Linhares"
   },
   {
    "title": "LOMAD: Local Anomaly Detection in Maritime Trajectories Using LSTM Prediction and Visual Analytics",
@@ -312,7 +312,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:HDshCWvjkbEC",
-   "authors_full": null
+   "authors_full": "Martim R. Teixeira, Gabriel Spadon, Claudio D. G. Linhares, Amilcar Soares"
   },
   {
    "title": "A Taxonomy-Driven Visual Analytics System for Exploring Unlabeled Trajectory Data",
@@ -321,7 +321,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:hC7cP41nSMkC",
-   "authors_full": null
+   "authors_full": "Ivan A. H. Cozzetti, Benjamin Powley, Rafael Messias Martins, Andreas Kerren, Claudio D. G. Linhares, Amilcar Soares"
   },
   {
    "title": "The Tutorial Educational Program (TEP): A Structured Model for Student Engagement in Higher Education",
@@ -330,7 +330,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:hFOr9nPyWt4C",
-   "authors_full": null
+   "authors_full": "Claudio D. G. Linhares"
   },
   {
    "title": "VILOD: Combining Visual Interactive Labeling With Active Learning for Object Detection",
@@ -339,7 +339,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:7PzlFSSx8tAC",
-   "authors_full": null
+   "authors_full": "Isac Holm, Rafael Messias Martins, Claudio D. G. Linhares, Amilcar Soares"
   },
   {
    "title": "EuroVis GDxDR 2026: Frontmatter",
@@ -348,7 +348,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:bEWYMUwI8FkC",
-   "authors_full": null
+   "authors_full": "Cláudio D. G. Linhares, Andreas Kerren, Rafael M. Martins, Amilcar Soares, Alessio Arleo, Stef van den Elzen, Fernando V. Paulovich"
   },
   {
    "title": "ForestVis: Visualization of 3D Forestry Point Clouds",
@@ -357,7 +357,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:R3hNpaxXUhUC",
-   "authors_full": null
+   "authors_full": "Benjamin Powley, Petra Horváth, Basam Dahy, Nivan Ferreira, Johan E. S. Fransson, Andreas Kerren, Claudio D. G. Linhares, Amilcar Soares"
   },
   {
    "title": "Visualization and evaluation of multivariate networks through dimensionality reduction and graph embeddings",
@@ -366,7 +366,7 @@ window.SCHOLAR = {
    "year": 2026,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:mB3voiENLucC",
-   "authors_full": null
+   "authors_full": "Pedro A. M. Gagini, Rafael Messias Martins, Amilcar Soares, Fernando V. Paulovich, Claudio D. G. Linhares"
   },
   {
    "title": "Visual Analytics for Global Supply Chain Decision-Making: A Tariff-Responsive Tool for Managers and Policymakers",
@@ -375,7 +375,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:dhFuZR0502QC",
-   "authors_full": null
+   "authors_full": "Muntaser Mohamed Nuttah, Oksana Holomsha, Hatem Algabroun, Cláudio D. G. Linhares"
   },
   {
    "title": "Recruiting Medical Professionals for Visualization Studies: Challenges and Practical Lessons from Clinical Contexts",
@@ -384,7 +384,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:9ZlFYXVOiuMC",
-   "authors_full": null
+   "authors_full": "Claudio D. G. Linhares"
   },
   {
    "title": "Visualizing Communities in Dynamic Multivariate Networks",
@@ -393,7 +393,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:mVmsd5A6BfQC",
-   "authors_full": null
+   "authors_full": "Karen Larkina, Oksana Holomsha, Lucas Lemos, Amilcar Soares, Rafael Messias Martins, Andreas Kerren, Vinícius R. P. Borges, Célia G. Ralha, Jean R. Ponciano, Claudio D. G. Linhares"
   },
   {
    "title": "PhD Education in Brazil and Sweden: A Comparative Pedagogical Analysis",
@@ -402,7 +402,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:_kc_bZDykSQC",
-   "authors_full": null
+   "authors_full": "Claudio D. G. Linhares"
   },
   {
    "title": "Visualizing Individual Tree Characteristics in Forest 3D Point Clouds Using Remote Sensing Data",
@@ -411,7 +411,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:iH-uZ7U-co4C",
-   "authors_full": null
+   "authors_full": "Amilcar Soares, Jorge Luis Zapico, Claudio D. G. Linhares, Rafael Messias Martins, Benjamin Powley, Liviu Ene, Basam Dahy, Johan E.S. Fransson"
   },
   {
    "title": "From exile to political revival: A social network analysis of ioannis metaxas (1919–1923)",
@@ -420,7 +420,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:Wp0gIr-vW9MC",
-   "authors_full": null
+   "authors_full": "Charikleia Tsakiri, Emily Hanscam, Claudio D. G. Linhares"
   },
   {
    "title": "Augmented Reality for Training in Small and Medium-Sized Manufacturing Companies",
@@ -429,7 +429,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:qxL8FJ1GzNcC",
-   "authors_full": null
+   "authors_full": "Abdulla Ainin, Hatem Algabroun, Claudio D. G. Linhares"
   },
   {
    "title": "Fairness-Aware Urban Planning in Sweden: An Interactive Visualization Tool for Equitable Cities",
@@ -438,7 +438,7 @@ window.SCHOLAR = {
    "year": 2025,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:M3ejUd6NZC8C",
-   "authors_full": null
+   "authors_full": "Reem Othman, Benjamin Powley, Rafael Messias Martins, Amilcar Soares, Andreas Kerren, Nivan Ferreira, Claudio D. G. Linhares"
   },
   {
    "title": "Advanced Techniques for Visual Analysis of Temporal Networks",
@@ -465,7 +465,7 @@ window.SCHOLAR = {
    "year": 2019,
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:qjMakFHDy7sC",
-   "authors_full": null
+   "authors_full": "Fabíola S. F. Pereira, Cláudio D. G. Linhares, Jean R. Ponciano, João Manuel Portela da Gama, Sandra de Amo, Gina M. B. Oliveira"
   },
   {
    "title": "Tadeu Rodrigues dos Santos Braga Desenvolvimento de um Sistema de Cadastro de Atividades do Docente Uberlândia, Brasil 2019",
