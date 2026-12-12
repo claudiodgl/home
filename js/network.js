@@ -52,6 +52,11 @@
   co.forEach(function(n){links.push({id:"me|"+n.id,source:SELF,target:n.id,papers:n.papers,first:n.first,spoke:true})});
   links.forEach(function(l){l.source=people[l.source];l.target=people[l.target]});
   var maxN=d3.max(co,function(n){return n.papers.length});
+  /* "Only 3+ papers" toggle: hides people with fewer than MIN papers in total. Positions never change. */
+  var MIN=3,few=false;
+  function keep(n){return !few||n.id===SELF||n.papers.length>=MIN}
+  function keepL(l){return keep(l.source)&&keep(l.target)}
+  function labelMin(){return few?MIN:4}     /* fewer people on screen: name all of them */
   function short(n){var t=n.name.split(" ");return t[0]+" "+t[t.length-1]}
 
   var setText=function(id,v){var e=document.getElementById(id);if(e)e.textContent=v};
@@ -107,7 +112,7 @@
   function hitCirc(b,c){var x=Math.max(b[0],Math.min(c.x,b[2])),y=Math.max(b[1],Math.min(c.y,b[3]));return (x-c.x)*(x-c.x)+(y-c.y)*(y-c.y)<c.r*c.r}
   function placeLabels(t,show){
     var items=[];label.each(function(d){if(show(d))items.push({d:d,el:this})});
-    var circ=nodes.filter(function(n){return n===me||cum(n.ys,t)>0}).map(function(n){return {n:n,x:n.x,y:n.y,r:(n===me?26:rAt(n,t))+1}});
+    var circ=nodes.filter(function(n){return n===me||keep(n)&&cum(n.ys,t)>0}).map(function(n){return {n:n,x:n.x,y:n.y,r:(n===me?26:rAt(n,t))+1}});
     items.sort(function(a,b){return (b.d===labelTop)-(a.d===labelTop)||b.d.papers.length-a.d.papers.length});
     var placed=[],H2=6,xm=W/2-2,ym=H/2-2;
     items.forEach(function(it){
@@ -188,8 +193,8 @@
 
   /* ---------- state + styling (no transitions: CSS fades opacity, so hover never stutters) ---------- */
   var year=Y1,focus=null,pinned=null,pf=null;  /* focus/pinned = {type:"node"|"link", d}; pf = hover coming from the side panel ({type:"year"|"paper"|"node"}) */
-  function visibleN(n){return n.id===SELF||n.first<=year}
-  function visibleL(l){return l.first<=year}
+  function visibleN(n){return n.id===SELF||n.first<=year&&keep(n)}
+  function visibleL(l){return l.first<=year&&keepL(l)}
   function neighbours(n){var s={};s[n.id]=1;links.forEach(function(l){if(!visibleL(l))return;if(l.source===n)s[l.target.id]=1;if(l.target===n)s[l.source.id]=1});return s}
   function style(skipPanel){
     var TEXT=css("--text"),MUTE=css("--mute"),BG=css("--bg"),LINE=css("--line2");
@@ -214,7 +219,7 @@
         if(lk)return l===lk?1:.04;
         return l.spoke?.5:.22})
       .style("pointer-events","none");          /* lines overlap too much to hover; only people are interactive */
-    function lop(n){if(!visibleN(n))return 0;if(nb)return nb[n.id]?1:0;if(lk)return (n===lk.source||n===lk.target)?1:0;return n.papers.length>=4?.9:0}
+    function lop(n){if(!visibleN(n))return 0;if(nb)return nb[n.id]?1:0;if(lk)return (n===lk.source||n===lk.target)?1:0;return n.papers.length>=labelMin()?.9:0}
     labelTop=f&&f.type==="node"?f.d:null;
     placeLabels(year,function(n){return lop(n)>0});
     label.attr("fill",TEXT).attr("stroke",BG).style("opacity",lop);
@@ -254,7 +259,7 @@
     var f=pinned||focus;
     if(!f||(f.type==="node"&&f.d===me)){
       var shown=co.filter(visibleN),np=P.filter(function(p){return p.y<=year}).length;
-      sKick.textContent=year<Y1?"Up to "+year:"All years";sH.textContent=np+" papers · "+shown.length+" co-authors";sH.style.color="";
+      sKick.textContent=year<Y1?"Up to "+year:"All years";sH.textContent=np+" papers · "+shown.length+" co-authors"+(few?" with "+MIN+"+ papers":"");sH.style.color="";
       sMeta.textContent="Papers per year, all co-authors";setBars(null);sSub.textContent="Most frequent co-authors";
       sList.innerHTML=shown.sort(function(a,b){return b.papers.length-a.papers.length}).slice(0,8)
         .map(function(n){return '<li data-k="'+esc(n.id)+'"><b>'+esc(n.name)+'</b><span>'+n.papers.length+' papers with '+EGO+' · since '+n.first+'</span></li>'}).join("");
@@ -324,14 +329,14 @@
   function clamp01(v){return v<0?0:(v>1?1:v)}
   function renderT(t){
     var BG=css("--bg"),MUTE=css("--mute");
-    node.style("opacity",function(n){return n===me?1:clamp01((t-(n.first-1))*1.6)})
-      .style("pointer-events",function(n){return n===me||t>n.first-1?"all":"none"});
+    node.style("opacity",function(n){return n===me?1:(keep(n)?clamp01((t-(n.first-1))*1.6):0)})
+      .style("pointer-events",function(n){return n===me||keep(n)&&t>n.first-1?"all":"none"});
     node.select("circle:not(.me-ring)").attr("r",function(n){return rAt(n,t)});
     link.attr("stroke",function(l){return l.spoke?color(l.first):MUTE})
       .attr("stroke-width",function(l){return wAt(l,t)})
-      .style("opacity",function(l){return clamp01((t-(l.first-1))*1.6)*(l.spoke?.55:.22)});
-    labelTop=null;placeLabels(t,function(n){return cum(n.ys,t)>=4});
-    label.style("opacity",function(n){return cum(n.ys,t)>=4?.9:0});
+      .style("opacity",function(l){return keepL(l)?clamp01((t-(l.first-1))*1.6)*(l.spoke?.55:.22):0});
+    labelTop=null;placeLabels(t,function(n){return keep(n)&&cum(n.ys,t)>=labelMin()});
+    label.style("opacity",function(n){return keep(n)&&cum(n.ys,t)>=labelMin()?.9:0});
     var y=Math.min(Y1,Math.max(Y0,Math.ceil(t-1e-6)));
     if(y!==shownYear){shownYear=y;year=y;slider.value=y;lbl.textContent=y;panel()}   /* panel/bars only when the year changes */
   }
@@ -358,6 +363,14 @@
   }
   slider.addEventListener("input",function(){stop();setYear(+slider.value)});
   btn.addEventListener("click",function(){playing?stop():play()});
+  var fBtn=document.getElementById("netFew");
+  fBtn.addEventListener("click",function(){
+    few=!few;fBtn.setAttribute("aria-pressed",few);
+    setText("nCo",co.filter(keep).length);
+    if(pinned&&!keep(pinned.d))pinned=null;
+    focus=pinned;pf=null;hideTip();
+    if(playing){renderT(tNow);panel()}else style();
+  });
 
   document.addEventListener("themechange",function(){setColors();style()});
   var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){var w=W,h=H;dims();if(Math.abs(w-W)>40||Math.abs(h-H)>40){layout()}style()},200)});

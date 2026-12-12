@@ -704,3 +704,11 @@ footer .copy-yrs{white-space:nowrap}
 .portrait .orbit i:nth-child(4){--a:120deg;--c:var(--sun)}
 /* TEP backdrop: the violet glow suits dark mode; in light mode use a soft warm paper tone instead */
 :root[data-theme="light"] .grant.tep .pic{background:radial-gradient(120% 90% at 50% 100%,color-mix(in srgb,var(--sun) 10%,var(--surface2)),var(--surface2))}
+
+/* network filter: hide co-authors with only 1 or 2 papers */
+.net-ctrl .few{flex:none;display:inline-flex;align-items:center;gap:8px;font-family:var(--f-body);font-weight:600;font-size:.82rem;color:var(--soft);background:transparent;border:1px solid var(--line2);border-radius:999px;padding:7px 13px;cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s,background .2s}
+.net-ctrl .few::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.net-ctrl .few:hover{border-color:var(--coral)}
+.net-ctrl .few[aria-pressed="true"]{color:var(--text);border-color:var(--coral);background:color-mix(in srgb,var(--coral) 16%,transparent)}
+.net-ctrl .few[aria-pressed="true"]::before{background:var(--coral);border-color:var(--coral)}
+@media (max-width:640px){.net-ctrl{flex-wrap:wrap}.net-ctrl .few{order:1;flex:1 1 100%;justify-content:center}}
