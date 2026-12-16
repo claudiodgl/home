@@ -1,9 +1,9 @@
 window.SCHOLAR = {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-16",
  "citations": {
-  "all": 357,
-  "since": 318
+  "all": 356,
+  "since": 317
  },
  "h_index": {
   "all": 10,
@@ -22,7 +22,7 @@ window.SCHOLAR = {
   "2022": 51,
   "2023": 44,
   "2024": 51,
-  "2025": 56,
+  "2025": 55,
   "2026": 67
  },
  "publications": [
@@ -270,15 +270,6 @@ window.SCHOLAR = {
    "authors_full": "Claudio D. G. Linhares, Jean R. Ponciano, Martim R. Oliveira, Amilcar Soares, Agma J.M. Traina, Andreas Kerren"
   },
   {
-   "title": "ECommVis: Supporting E-Commerce Marketplace Advertising Outcomes Through a Visual Analytics System",
-   "authors": "HLS Gino, JR Ponciano, CDG Linhares, AJM Traina",
-   "venue": "IEEE Open Journal of the Computer Society, 2026",
-   "year": 2026,
-   "citations": 1,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:L8Ckcad2t8MC",
-   "authors_full": "Henrique L. S. Gino, Jean R. Ponciano, Claudio D. G. Linhares, Agma J. M. Traina"
-  },
-  {
    "title": "A Visualization Approach for Simulating and Analyzing Infection Spread Dynamics Using Temporal Networks",
    "authors": "JR Ponciano, GP Vezono, CDG Linhares",
    "venue": "Journal of Information and Data Management 13 (2), 2022",
@@ -331,6 +322,15 @@ window.SCHOLAR = {
    "citations": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:hFOr9nPyWt4C",
    "authors_full": "Claudio D. G. Linhares"
+  },
+  {
+   "title": "ECommVis: Supporting E-Commerce Marketplace Advertising Outcomes Through a Visual Analytics System",
+   "authors": "HLS Gino, JR Ponciano, CDG Linhares, AJM Traina",
+   "venue": "IEEE Open Journal of the Computer Society, 2026",
+   "year": 2026,
+   "citations": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Cj0tLEAAAAJ&pagesize=100&citation_for_view=4Cj0tLEAAAAJ:L8Ckcad2t8MC",
+   "authors_full": "Henrique L. S. Gino, Jean R. Ponciano, Claudio D. G. Linhares, Agma J. M. Traina"
   },
   {
    "title": "VILOD: Combining Visual Interactive Labeling With Active Learning for Object Detection",
