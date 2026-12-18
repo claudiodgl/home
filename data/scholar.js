@@ -1,6 +1,6 @@
 window.SCHOLAR = {
  "profile": "https://scholar.google.com/citations?user=4Cj0tLEAAAAJ&hl=en",
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "citations": {
   "all": 356,
   "since": 317
